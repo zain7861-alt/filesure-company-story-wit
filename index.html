@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FileSure | Company Intelligence</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">FileSure<span>.</span></div>
+        <nav>
+            <a href="#overview">Overview</a>
+            <a href="#financials">Financials</a>
+            <a href="#timeline">Timeline</a>
+            <a href="#data-quality">Data Quality</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="overview">
+            <p class="eyebrow">COMPANY INTELLIGENCE REPORT</p>
+            <h1 id="companyName">Loading company...</h1>
+            <p id="companyNote">Loading company information...</p>
+            <div class="hero-bottom">
+                <span>Corporate filing history</span>
+                <a href="data/filings.json" download>
+                    Download original filings ↓
+                </a>
+            </div>
+        </section>
+
+        <section class="financial-section" id="financials">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">FINANCIAL PERFORMANCE</p>
+                    <h2>Financial overview</h2>
+                    <p class="subtitle">A year-by-year view of company performance.</p>
+                </div>
+                <span class="unit-label">All values in ₹ lakh</span>
+            </div>
+
+            <div class="summary-grid">
+                <article class="summary-card">
+                    <p>Latest revenue</p>
+                    <h3 id="latestRevenue">--</h3>
+                    <span>FY 2024–25</span>
+                </article>
+
+                <article class="summary-card">
+                    <p>Latest profit</p>
+                    <h3 id="latestProfit">--</h3>
+                    <span>FY 2024–25</span>
+                </article>
+
+                <article class="summary-card">
+                    <p>Financial years available</p>
+                    <h3 id="recordCount">--</h3>
+                    <span>Distinct reporting years</span>
+                </article>
+            </div>
+
+            <h3 class="subheading">Revenue and profit history</h3>
+            <div id="financialsChart">
+                Loading financial records...
+            </div>
+            <p class="chart-note">
+                Missing financial years are not treated as zero.
+                Revised accounts are preferred where supplied.
+            </p>
+        </section>
+
+        <section id="timeline">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">CORPORATE HISTORY</p>
+                    <h2>Company timeline</h2>
+                    <p class="subtitle">Important events recorded in the supplied filings.</p>
+                </div>
+            </div>
+
+            <div id="timelineContent">Loading company history...</div>
+        </section>
+
+        <section id="data-quality">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">DATA REVIEW</p>
+                    <h2>Data quality observations</h2>
+                    <p class="subtitle">
+                        Inconsistencies and limitations identified in the source records.
+                    </p>
+                </div>
+            </div>
+
+            <div id="issues">Checking source data...</div>
+        </section>
+
+        <footer>
+            <strong>FileSure.</strong>
+            <p>Company intelligence through public filing data.</p>
+            <small>Demonstration using fictional company information.</small>
+        </footer>
+
+    </main>
+
+</body>
+</html>
